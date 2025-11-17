@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "WebFetch(domain:www.reddit.com)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
